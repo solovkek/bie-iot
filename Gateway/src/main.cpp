@@ -26,7 +26,7 @@ static const uint16_t MQTT_PORT = 1883;
 
 static const char* INFLUXDB_ORG = "BIE-IOT";
 static const char* INFLUXDB_URL = "https://eu-central-1-1.aws.cloud2.influxdata.com";
-static const char* INFLUXDB_TOKEN = "YDG4AMcMV3T4Fil_MxoLaeENvEt7GuTPDCD2mTGDjmLq5kTuVpulpJcoUfefEkb_QqRLLnyKPFGhZ_TO86e4eQ==";
+static const char* INFLUXDB_TOKEN = "YDG4AMcMV3T4Fil_MxoLaeENvEt7GuTPDCD2mTGDjmLq5kTuVpulp***********";
 static const char* INFLUXDB_BUCKET = "test-bucket";
 
 InfluxDBClient influx(INFLUXDB_URL, INFLUXDB_ORG, INFLUXDB_BUCKET, INFLUXDB_TOKEN);
